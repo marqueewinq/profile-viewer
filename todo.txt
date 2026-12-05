@@ -1,0 +1,28 @@
+Mimes & Puppeteer
+
+ - Wraith Construct Infantry, 5 models
+ - Infiltrators
+ - Puppeteer commands one of: Advance & Charge, 5+ FNP, Explode on death in melee
+
+Detachment: Starlight Engines
+
+Firing Deck++: 
+    - When using firing deck, weapons of the embarked unit get [SUSTAINED HITS 1].
+    - All weapons of vehicles get [SUSTAINED HITS 1].
+
+One Voidweaver can be a Star Vector (character) for +20 pts:
+    - +2 Movement, +2 Wounds, +1 BS
+    - Once per game, 3D6 torrent with [devastating wounds]
+
++ polychrome 15"
++ Repair D3+1 wounds of vehicles
++ 
+
+Stratagems:
+
+ - Weapons of vehicle or embarked get [lethal hits 1].
+ - Get -1 to Wound until end of the phase
+ - Unit with polychromatic camouflage 18" -> 12" (2 CP)
+ - Charge after transport move
+ - Better tank shock
+ - Uppy-downy

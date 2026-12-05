@@ -375,22 +375,22 @@
                                     <thead>
                                         <tr>
                                             <th>Battle Size <br />(in points)</th>
-                                            <th>Number of Tokens</th>
+                                            <th>Luck Points</th>
                                         </tr>
                                     </thead>
                                     <tbody>
-                                        <tr ng-repeat="token in profile.battleFocusTokens">
+                                        <tr ng-repeat="token in profile.luckPoints">
                                             <td>{{ token.size }} ⊗</td>
-                                            <td>{{ token.tokens }}</td>
+                                            <td>{{ token.points }}</td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
                         </div>
                         <div class="agile-maneuvers-section">
-                            <h4>Agile Maneuvers</h4>
+                            <h4>Masterful Performances</h4>
                             <div class="agile-maneuvers-grid">
-                                <div class="maneuver-card" ng-repeat="maneuver in profile.agileManeuvers">
+                                <div class="maneuver-card" ng-repeat="maneuver in profile.masterfulPerformances">
                                     <strong>{{ maneuver.name }}</strong>
                                     <div class="maneuver-detail" ng-if="maneuver.trigger">
                                         <em>Trigger:</em> <span>{{ maneuver.trigger }}</span>
@@ -401,12 +401,11 @@
                                     <div class="maneuver-detail" ng-if="maneuver.restrictions">
                                         <em>Restrictions:</em> <span>{{ maneuver.restrictions }}</span>
                                     </div>
+                                    <div class="maneuver-detail" ng-if="maneuver.cost">
+                                        <em>Cost:</em> <span>{{ maneuver.cost }} Luck Point(s)</span>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="disparate-paths-section">
-                            <h4>Disparate Paths</h4>
-                            <p ng-bind-html="safeHTML(profile.disparatePaths)"></p>
                         </div>
                         <div class="footnote-section" ng-if="profile.footnotes && profile.footnotes.length">
                             <h4>Footnotes</h4>
